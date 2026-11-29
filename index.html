@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Agra Tour | Explore Agra with a Local</title>
+
+<meta name="description" content="Discover Taj Mahal, Agra Fort and local experiences with Agra Tour. Book your private sightseeing experience.">
+
+<style>
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{font-family:Arial,sans-serif;color:#24302c;background:#fff}
+
+header{background:#142c32;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center}
+
+.logo{font-size:25px;font-weight:800;letter-spacing:2px}
+
+nav a{color:white;text-decoration:none;margin-left:18px;font-size:14px}
+
+.hero{min-height:510px;background:linear-gradient(90deg,rgba(0,0,0,.7),rgba(0,0,0,.12)),url('https://images.unsplash.com/photo-1564507592333-c60657eea523?w=1600') center/cover;display:flex;align-items:center;padding:55px 8%;color:white}
+
+.hero h1{font-size:clamp(38px,7vw,65px);max-width:650px;line-height:1.1;margin:18px 0}
+
+.hero p{font-size:18px;line-height:1.6;max-width:520px}
+
+.btn{display:inline-block;background:#c58b49;color:white;padding:15px 25px;border-radius:5px;text-decoration:none;border:0;font-weight:bold;margin-top:24px;cursor:pointer}
+
+section{padding:65px 7%}
+
+.section-title{text-align:center;font-size:32px;margin-bottom:12px}
+
+.subtitle{text-align:center;color:#777;margin-bottom:35px}
+
+.tours{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+
+.card{border:1px solid #eee;border-radius:12px;overflow:hidden;box-shadow:0 5px 20px #0000000d}
+
+.card img{width:100%;height:200px;object-fit:cover}
+
+.card-content{padding:20px}
+
+.card h3{margin-bottom:12px}
+
+.card p{color:#666;line-height:1.6;font-size:14px}
+
+.card a{color:#9a672f;font-weight:bold;text-decoration:none;display:inline-block;margin-top:18px}
+
+.about{background:#f7f5f0;text-align:center;line-height:1.8}
+
+.booking{max-width:650px;margin:auto;background:#f8f8f8;padding:28px;border-radius:12px}
+
+label{display:block;font-weight:bold;margin:15px 0 7px}
+
+input,select,textarea{width:100%;padding:13px;border:1px solid #ddd;border-radius:6px;font-size:16px;background:white}
+
+.booking button{width:100%;font-size:16px}
+
+footer{background:#142c32;color:white;text-align:center;padding:35px 15px;line-height:2}
+
+.small{font-size:12px;color:#bbb}
+
+@media(max-width:600px){nav a{margin-left:8px;font-size:12px}.logo{font-size:20px}.hero{min-height:450px}}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">AGRA TOUR</div>
+
+<nav>
+
+<a href="#tours">Tours</a>
+
+<a href="#about">About</a>
+
+<a href="#booking">Book Now</a>
+
+</nav>
+
+</header>
+
+<div class="hero">
+
+<div>
+
+<p>WELCOME TO AGRA, INDIA</p>
+
+<h1>Discover the Magic of Agra</h1>
+
+<p>Explore the Taj Mahal, historic forts and beautiful local experiences with a local host.</p>
+
+<a class="btn" href="#tours">Explore Our Tours</a>
+
+</div>
+
+</div>
+
+<section id="tours">
+
+<h2 class="section-title">Our Popular Tours</h2>
+
+<p class="subtitle">Discover Agra through unforgettable experiences</p>
+
+<div class="tours">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?w=800" alt="Taj Mahal">
+
+<div class="card-content">
+
+<h3>Agra Full Day Sightseeing</h3>
+
+<p>Explore the Taj Mahal, Agra Fort, local handicrafts and Sadar Bazar.</p>
+
+<a href="#booking">Book This Tour →</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=800" alt="Indian heritage">
+
+<div class="card-content">
+
+<h3>Taj Mahal Sunrise Tour</h3>
+
+<p>Experience the beauty of the Taj Mahal in the early morning light.</p>
+
+<a href="#booking">Book This Tour →</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=800" alt="Historic architecture">
+
+<div class="card-content">
+
+<h3>Agra Heritage Tour</h3>
+
+<p>Discover Agra's history, architecture and fascinating stories.</p>
+
+<a href="#booking">Book This Tour →</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="about" id="about">
+
+<h2 class="section-title">Explore Agra with a Local</h2>
+
+<p>We help visitors discover the beauty, history and culture of Agra through private sightseeing experiences and local hospitality.</p>
+
+</section>
+
+<section id="booking">
+
+<h2 class="section-title">Request Your Booking</h2>
+
+<p class="subtitle">Plan your Agra experience with us</p>
+
+<div class="booking">
+
+<form id="bookingForm">
+
+<label>Your Tour</label>
+
+<select id="tour" required>
+
+<option>Agra Full Day Sightseeing</option>
+
+<option>Taj Mahal Sunrise Tour</option>
+
+<option>Agra Heritage Tour</option>
+
+</select>
+
+<label>Travel Date</label>
+
+<input type="date" id="date" required>
+
+<label>Number of Guests</label>
+
+<select id="guests">
+
+<option>1</option><option selected>2</option>
+
+<option>3</option><option>4</option>
+
+<option>5</option><option>6</option>
+
+</select>
+
+<label>Full Name</label>
+
+<input type="text" id="name" placeholder="Your name" required>
+
+<label>WhatsApp Number</label>
+
+<input type="tel" id="phone" placeholder="+91..." required>
+
+<label>Hotel / Pickup Location</label>
+
+<input type="text" id="hotel" placeholder="Your hotel in Agra">
+
+<button class="btn" type="submit">Send Booking Enquiry</button>
+
+</form>
+
+<p id="message" style="margin-top:15px;color:#28734a"></p>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>AGRA TOUR</h2>
+
+<p>Discover Agra with a Local Touch</p>
+
+<p>Taj Mahal | Agra Fort | Local Experiences</p>
+
+<p class="small">© 2026 Agra Tour. All rights reserved.</p>
+
+</footer>
+
+<script>
+
+document.getElementById('date').min =
+
+new Date().toISOString().split('T')[0];
+
+document.getElementById('bookingForm').addEventListener('submit',function(e){
+
+e.preventDefault();
+
+const details =
+
+"Agra Tour Booking Enquiry\n"+
+
+"Tour: "+document.getElementById('tour').value+"\n"+
+
+"Date: "+document.getElementById('date').value+"\n"+
+
+"Guests: "+document.getElementById('guests').value+"\n"+
+
+"Name: "+document.getElementById('name').value+"\n"+
+
+"Phone: "+document.getElementById('phone').value+"\n"+
+
+"Hotel: "+document.getElementById('hotel').value;
+
+document.getElementById('message').innerText =
+
+"Your enquiry details are ready. Booking is not yet submitted; WhatsApp and booking database will be connected next.";
+
+});
+
+</script>
+
+</body>
+
+</html>
