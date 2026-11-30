@@ -273,7 +273,7 @@ const details =
 "Hotel: "+document.getElementById('hotel').value;
 
 document.getElementById('message').innerText =
-
+window.location.href = 'https://wa.me/918791616538?text=' + encodeURIComponent(details);
 "Your enquiry details are ready. Booking is not yet submitted; WhatsApp and booking database will be connected next.";
 
 });
